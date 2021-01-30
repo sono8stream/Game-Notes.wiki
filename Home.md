@@ -1,1 +1,1 @@
-Welcome to the Game-Notes wiki!
+ゲームの構想を置いていきます
